@@ -1,6 +1,8 @@
-main:
 
-   - title: "Who follows whom? Benchmarking portfolio managers on a network"
+
+   main:
+
+  - title: "Who follows whom? Benchmarking portfolio managers on a network"
     authors: Chi-Sheng Lo
     journal: Economics Letters
     link: https://www.sciencedirect.com/science/article/pii/S0165176526006130
